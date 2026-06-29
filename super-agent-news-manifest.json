@@ -1,0 +1,26 @@
+{
+  "citations": [
+    "[forbes.com](https://news.google.com/rss/articles/CBMijwFBVV95cUxQNnZNM2dDXzRibUR1d0RUNFV3Ujdyc0FEZW9EOThxcG5pR0lKQkVXV25NWXVuRnEzX3RxY0xoeENOSVE2cTl3V3VtNVdqbDBabzg0eUZZWmhnbDQyUTJ2aHFqcGRYeFcwbng4LTJQc0RaaEc4YlJFaDVwZjlSaV96SEtVME1KSzcxeXNKZldFTQ)",
+    "[blog.google](https://news.google.com/rss/articles/CBMitAFBVV95cUxOVjllUkZKb0szb0oyXzd5NnNVdGlQZk9PYmNkWlQyU3VkdGpNNGFhaVVoRGdOaFB1dDNRbUVrMWRzdFRnc3JBZlZZUThFeHdjQTljTW1oVnJPU1p6MDU2b2lZQ2tsV0I5Q2NSeWdhd09FV0plYTB3NmdTRlZVbHlQQ3gzazZpOVYzMWV4QjQ4S0xnT0tickhIZVMzcTVWMjVOQ2xpS2dOZTFXUms4LTJ0Y2s0YU0)",
+    "[bwmarketingworld.com](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOelJpbU0yTHN5ZFFndnZIdVJLWG5jUlNiX05iOFhsVHN1cnhRb2UzakRyRkR6RVNId1I1VVRtd0RRZUlHdVFXSmtPNVNHbTkwcFBVUGRuZG01YTVmaUFyRHlGX3RUcWhlUGQtem9EajJYTkIwUUxJWnlnY2ZZQ05SaGc4am93a1JtX2ZVNkpUQjRQUTRwd3BQemFoYkZHMTBrUHg2ZUZtMC1RbFFybUZ3Tlg5WEo1Vm54Mk9xMjdXdnliUQ)"
+  ],
+  "design_plan": "rng=42; audience=competitor_comparison; AIDA: Hero=Attention, Context=Interest, Compare=Desire, CTA=Action; hero_math=max-width 1120px, 2\u20133 lines; density_check=compare-grid grid-auto-flow:dense; contrast_check=black primary + white secondary; motion_guard=GSAP+prefers-reduced-motion",
+  "generated_at": "2026-06-29T20:53:33.485041+00:00",
+  "headline": "Super vs Folk \u2014 Personal AI Agents for Real Computer Work",
+  "site_brief": {
+    "audience": "people comparing Super with Folk",
+    "competitor": "Folk",
+    "goal": "Create a fair but persuasive competitor comparison page for Super vs Folk. Use supplied sources for current facts, avoid fake claims, and make the practical argument that Super is better suited for repeated computer-use work because its cache can lower repeated execution cost.",
+    "kind": "competitor_comparison",
+    "queries": [
+      "Folk AI agent",
+      "Folk AI assistant",
+      "Folk automation",
+      "personal AI agents",
+      "computer use AI agent"
+    ],
+    "slug": "super-vs-folk",
+    "title": "Super vs Folk"
+  },
+  "summary": "A fair, design-forward comparison for people evaluating Super against Folk. Folk is positioned as a lightweight, relationship- and workflow-oriented assistant, while Super is built for repeated, high-friction computer-use workflows. With native computer control and a reusable computer-use cache, Super is the sharper alternative when you need agents that actually operate software again and again."
+}
